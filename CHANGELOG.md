@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 - 2026-12-05
+
+- Updated the bundled Plugin Update Checker library to 6.0 (newer Markdown parser for release notes, a security precaution).
+- Tested with WordPress 7.1.
+
 ## 1.0.1 - 2026-06-21
 
 - Connections: parse IPv6 `DB_HOST` values correctly (`::1`, `[::1]:3306`, bracketed with port).

@@ -3,9 +3,9 @@ Contributors: randomwire
 Donate link: https://ko-fi.com/randomwire
 Tags: database, backup, restore, optimize, repair
 Requires at least: 6.5
-Tested up to: 6.8
+Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -68,6 +68,10 @@ No. Those capabilities were intentionally removed. The plugin only performs safe
 operations plus backup/restore.
 
 == Changelog ==
+
+= 1.0.2 =
+* Updated the bundled Plugin Update Checker library to 6.0 (newer Markdown parser for release notes, a security precaution).
+* Tested with WordPress 7.1.
 
 = 1.0.1 =
 * Connections: support IPv6 database hosts (e.g. ::1, [::1]:3306).
